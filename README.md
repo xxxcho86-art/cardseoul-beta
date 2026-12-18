@@ -1,1 +1,1 @@
-# cardseoul-beta
+# cardseoul-beta 1.8
